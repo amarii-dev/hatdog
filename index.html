@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For You</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="gradient-bg"></div>
+  <div class="hearts-layer"></div>
+
+  <!-- Audio -->
+  <audio id="bgMusic" src="assets/audio/bg-music.mp3" loop></audio>
+  <audio id="popSound" src="assets/audio/pop.mp3"></audio>
+
+  <!-- Snoopy -->
+  <img id="snoopyLeft" src="assets/media/snoopy.png" class="hidden snoopy">
+  <img id="snoopyRight" src="assets/media/snoopy2.png" class="hidden snoopy">
+
+  <main class="stage">
+
+    <section id="welcome" class="card welcome">
+      hellooo, pretty girl ;)
+      <div class="tap-hint">tap anywhere</div>
+    </section>
+
+    <section id="thoughts" class="hidden">
+      <p class="thought">i know we've both been busy</p>
+      <p class="thought">school has been so demanding</p>
+      <p class="thought">i took time to build this site because why not coconut lol</p>
+      <p class="thought">i have an impooooortant question to ask :0</p>
+    </section>
+
+    <section id="question" class="card hidden">
+      will you be my valentine?
+      <div class="buttons hidden">
+        <button id="yes">Yes</button>
+        <button id="no">No</button>
+      </div>
+    </section>
+
+    <section id="whyNot" class="card hidden">
+      why not? :(
+    </section>
+
+    <!-- Extra texts -->
+    <div id="extraTexts" class="hidden">
+      <p id="text1">pls pls pls?</p>
+      <p id="text2">ah paita</p>
+      <p id="text3">hindi ka ba naawa bro? :(</p>
+    </div>
+
+    <div id="popup" class="popup hidden"></div>
+
+    <section id="celebration" class="hidden"></section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
